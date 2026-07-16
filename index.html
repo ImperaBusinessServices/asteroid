@@ -258,6 +258,23 @@
   }
   .btn:active { transform: translateY(1px); }
 
+  .marketplace {
+    display: inline-block;
+    pointer-events: auto;
+    margin-top: 20px;
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color .2s ease, border-color .2s ease;
+  }
+  .marketplace:hover {
+    color: var(--violet);
+    border-bottom-color: color-mix(in srgb, var(--violet) 55%, transparent);
+  }
+
   .gameover h1 {
     background: linear-gradient(96deg, var(--magenta), var(--violet) 60%, var(--magenta));
     -webkit-background-clip: text;
@@ -779,7 +796,8 @@
         ? `<span class="new">★ NEW BEST</span>`
         : `Best <b style="color:var(--text)">${best}</b> &nbsp;·&nbsp; survived ${elapsed.toFixed(1)}s`}</div>
       <button class="btn" id="go">Play Again</button>
-      <div class="hint" style="margin-top:16px">Press <b>Enter</b> or <b>Space</b></div>`;
+      <div class="hint" style="margin-top:16px">Press <b>Enter</b> or <b>Space</b></div>
+      <a class="marketplace" href="https://imperabusinessservices.com/marketplace.html" target="_blank" rel="noopener">More apps at the Impera Marketplace →</a>`;
     document.getElementById("go").onclick = start;
   }
 
